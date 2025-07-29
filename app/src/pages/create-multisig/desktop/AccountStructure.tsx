@@ -13,7 +13,7 @@ import { decodeAddress, encodeMultiAddress } from '@polkadot/util-crypto';
 import React, { useEffect, useState } from 'react';
 import { useToggle } from 'react-use';
 
-import { useApi } from '@mimir-wallet/polkadot-core';
+import { useApi, zeroAddress } from '@mimir-wallet/polkadot-core';
 import { service } from '@mimir-wallet/service';
 import { Button, Modal, ModalBody, ModalContent, ModalHeader } from '@mimir-wallet/ui';
 
@@ -51,7 +51,7 @@ function AccountStructure({ members, name, threshold, isPureProxy }: AccountStru
         type: 'pure',
         isUnknownPure: true,
         name: name,
-        address: multisigAccount.address,
+        address: zeroAddress,
         createdAt: 0,
         delegatees: [{ ...multisigAccount, proxyDelay: 0, proxyNetwork: genesisHash, proxyType: 'Any' }],
         createdBlock: '0',
@@ -103,7 +103,7 @@ function AccountStructure({ members, name, threshold, isPureProxy }: AccountStru
           type: 'pure',
           isUnknownPure: true,
           name: name,
-          address: multisigAccount.address,
+          address: zeroAddress,
           createdAt: 0,
           delegatees: [{ ...multisigAccount, proxyDelay: 0, proxyNetwork: genesisHash, proxyType: 'Any' }],
           createdBlock: '0',
