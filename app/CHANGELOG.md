@@ -1,5 +1,113 @@
 # Changelog
 
+## [3.0.0](https://github.com/gx89qqhuy5vd/mimir-wallet/compare/mimir-wallet-app-v2.32.0...mimir-wallet-app-v3.0.0) (2025-10-19)
+
+
+### ⚠ BREAKING CHANGES
+
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/198))
+
+### Features
+
+* Add Acurast Canary network support ([#323](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/323)) ([b0cd808](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/b0cd808baea2acfe52c5fd727456c3ce11b1261f))
+* add ai assistant for mimir ([#319](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/319)) ([7e98c72](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/7e98c72cd92d22911fdf108425ee040ade12511d))
+* Add astar network support ([#230](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/230)) ([dbdfc6a](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/dbdfc6aa0c3c097ff2e6c618fa7506f455da2680))
+* add bounty manager dapp support for paseo chain ([#181](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/181)) ([8e0d7c0](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/8e0d7c0c0c3e402331db083db208a509d56a23ae))
+* add comprehensive analytics tracking for user interactions ([#326](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/326)) ([f79fa9d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/f79fa9dfe4a9daca2bf0de3986760fae50ff3ea6))
+* Add conviction voting display ([#273](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/273)) ([4473037](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/4473037108e8ee4b67bee0e1c3346f9eae79d86c))
+* Add cross-chain calldata display component ([#291](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/291)) ([7f5239f](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/7f5239f2746541b269848749c4a7ea0f3938dacf))
+* Add cross-chain simulation support with XCM integration ([#285](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/285)) ([6a20866](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/6a20866e406a7b15946387559c33e557f852e525))
+* add delete address book functionality ([#190](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/190)) ([7182d7b](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/7182d7bd6b56fd0eba9bf52fea434b28a292c637))
+* Add dry run API support for transaction simulation ([#207](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/207)) ([5ad5ea4](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/5ad5ea46de4c1cc8e9e7624e9abf33e6811aa480))
+* Add ErrorBoundary for submit transaction ([#309](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/309)) ([c453b66](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/c453b664d56ecf2568d92080ec1fd9bde32a049d))
+* add global account search and refactor UI components ([#167](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/167)) ([f603d4e](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/f603d4eef7a6ecf3839acc07d45837db0d17f7e7))
+* Add group by date for transaction ([#284](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/284)) ([c953973](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/c9539736ecb48862b7ef46f560dc38391ffe4c95))
+* Add moonbeam and tanssi network support ([#327](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/327)) ([552dbdf](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/552dbdfcb8f6e5b27a73856e5118a867e9f5c05d))
+* Add multi-transfer app ([#271](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/271)) ([885ac1f](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/885ac1f54f7a20eca8384b16652807f67e6c6f19))
+* Add notification center feature ([#282](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/282)) ([544e31e](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/544e31ed5fbe7ab3b8131a241405af3c09cf5cf6))
+* add permission check when submit transaction ([#164](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/164)) ([0239a95](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/0239a95fc961b668aa0c825e65dea758e02ee0db))
+* Add polkassembly app supported ([#265](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/265)) ([bf6b980](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/bf6b98073751ed35960b72d2ea9e23630df9bb64))
+* add posthog integration ([#276](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/276)) ([0cf1a5d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/0cf1a5d01d93cb8994202378bfe0f69ed99b9ea5))
+* Add proposer management for multisig members and enable propose transaction submission ([#171](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/171)) ([d6c280b](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/d6c280b64ec65fd44c7330fa4d5d7d928fc6804d))
+* Add regoinx dapp support ([00508fe](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/00508fe44561f9f99d7c0c26b9392b11c72c9475))
+* add relay chain auto-dependency for all parachains ([#321](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/321)) ([8726ec0](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/8726ec0e017207c30f676fe15c5ee6931dc05554))
+* Add remote proxy support ([#236](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/236)) ([94a9384](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/94a9384a9b5ce8caf3fb7631cb296313b3236e0d))
+* Add sonner to replace react-toastify ([#280](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/280)) ([37d2a92](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/37d2a92d0b31d4a33b63b56b4454db68c6b8be20))
+* add template detail view functionality ([#174](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/174)) ([6f41444](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/6f414449aff405f996a28d71b1e73651a3a76b91))
+* Add tooltip for favorite dapp items ([#275](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/275)) ([7941dad](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/7941dad99eb108f7905aafcc0a60ec39ad83ee7b))
+* add transaction subscription functionality ([#213](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/213)) ([712fe5e](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/712fe5e157d8b6f6fae9c23864af2cd1d84630b6))
+* add visible field to DappOption for display control ([#305](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/305)) ([e51e746](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/e51e746247cd78cb16f723db021aa9e3e5f29bef))
+* Add walletconnect in dapp page ([#217](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/217)) ([df48b70](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/df48b702a2e338ec029e1f9f19227497f0c813e4))
+* Add zkverify mainnet support ([#312](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/312)) ([12f0a58](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/12f0a584b31b841018053b6122aef111789d674d))
+* Add zkVerify testnet supported ([#251](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/251)) ([d4e84ea](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/d4e84ea273a60fbe22f62842f5d2b9b8f4323cb5))
+* allow adding lower permission proxies when higher permission proxies exist ([#215](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/215)) ([633566f](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/633566fcfa02b9885b230ce9359e5af689c13573))
+* change polkadot cloud staking app informations ([#307](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/307)) ([ed1988a](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/ed1988ab01e3762625c0df9235f88120ff5b4465))
+* **dapp:** Add bounties app developed by the PAPI team ([#262](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/262)) ([fd8d842](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/fd8d8421ddf1b68b5d7f014050f50c83b44dd7a7))
+* **dapp:** implement custom dapp management system ([#249](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/249)) ([2e7ea43](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/2e7ea431e242abd223a4da6e465aa02dac9f189a))
+* distinguish between transactions already added to batch and those not yet added in Restore page to prevent duplicate additions ([#200](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/200)) ([171b469](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/171b469ec39d38214c6027883428ff148e2da4c2))
+* enable restore batch from remote ([#173](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/173)) ([0a9fe25](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/0a9fe25191899d1bf434bb9b11a1fa39cc9591ad))
+* Fee payment with any sufficient asset on AssetHub ([#254](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/254)) ([3bd1d51](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/3bd1d514ef9b63a2bcb6faa453da75d37f2e5369))
+* implement AssetHub migration support ([#259](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/259)) ([7845ce3](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/7845ce36950dd1aba6e36d19104803a86a00fde0))
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/198)) ([fb36c15](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/fb36c15c7f5b68bedde4044a8a0a427d0f2247d8))
+* implement success UI for multisig account creation ([#216](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/216)) ([dbd231a](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/dbd231acc4d800897c34732aafb53d324557ee85))
+* implement WalletConnect integration for seamless dApp connections ([#206](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/206)) ([233a97d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/233a97daa09027029b33440d158a7b8e35dfefbe))
+* Improve UI display and user experience ([#218](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/218)) ([ca773e0](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/ca773e0e6b6b3dc26c50b5962915972c9976e82e))
+* migrate some ui components to shadcn ([#278](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/278)) ([dbae147](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/dbae1470095bb1b176bbc7ccaa5556a474495e42))
+* Optimize balance retrieval logic ([#311](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/311)) ([1fca39d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/1fca39d1ba9e5872e8bf28ba22f148794882128b))
+* optimize rpc connection and improve network stability ([#193](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/193)) ([9efb95d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/9efb95dfa9c26ff53ca71dac15ac06d1c2dfeec6))
+* refactor home UI and add assets,analytic pages ([#270](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/270)) ([4aa422d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/4aa422d9eba53ecb19c30a5e78e259a59c13fa79))
+* Refactor sidebar system with modular architecture and ShadCN integration ([#293](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/293)) ([2e5fe6d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/2e5fe6d7c38da29a6261bc10265fdb2cc6853467))
+* remove assethub next westend network ([#232](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/232)) ([933e0b0](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/933e0b031d6de0084302715ee57ebe812d6fd01f))
+* remove batch restore functionality ([#204](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/204)) ([c2d7510](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/c2d751030b35c550c7929b4f46dcd433d763e6c6))
+* **structure:** initialize monorepo with turborepo, and begin migration from MUI to Hero UI ([#162](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/162)) ([ea86f0b](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/ea86f0b602baa68ca7f6b51e94cfe60a656dd8dc))
+* subscribe wallet accounts changed ([#176](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/176)) ([cc6e017](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/cc6e017c409f1474ab70328edd600589e41c4ebc))
+* Support eth address transfer on westend ([#234](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/234)) ([2999f15](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/2999f15732f16a114e5bbc1df593f55bffd0fe56))
+* support eth address trasfer on westend assethub ([#224](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/224)) ([6ba2489](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/6ba24895078e3c718123046bf21596de4b0b1306))
+* **transactions:** refactor approval flow with enhanced multisig execution ([#256](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/256)) ([78c6a94](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/78c6a9406ce40ab501894ae907def11fdc277920))
+* **ui:** enhance transaction components and improve user experience ([#261](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/261)) ([a8d317d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/a8d317dde0cfe4afbce38aa8c256720d839a866b))
+* **ui:** refactor add proxy UX with responsive design and step wizard ([#268](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/268)) ([31f63b3](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/31f63b3e47c004f1841571e644f6092e97e31c21))
+* **ui:** refactor create multisig UX with responsive design and step wizard ([#267](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/267)) ([8d338df](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/8d338dff9ce6163f74aa5e9508a0a66e81dac92e))
+* Update asset price source ([#244](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/244)) ([6f862ff](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/6f862ffdd0a71fdd84233c9ca3ee41a0497e901b))
+* Update google analytic config ([#202](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/202)) ([36337d4](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/36337d463e22f99e588d756d3820f839abbb1749))
+* Upgrade polkadotjs to 16.2.2 to support ExtrinsicV5 ([#247](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/247)) ([debdfed](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/debdfed0f64d962a7a8d61994eaa54b3e325a7f0))
+
+
+### Bug Fixes
+
+* Add LiquidityRestrictions error handling for reserve lock checks ([#197](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/197)) ([e2d0e9d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/e2d0e9d8c16c929497d6cb9306fef7c9d10b06c4))
+* filter proposers by network when displaying proposers ([#188](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/188)) ([e32e7b8](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/e32e7b818991ead99c2ae15bb4c2613bafd71180))
+* fix batch scrollbar issue ([#182](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/182)) ([3c34a47](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/3c34a47fa3b45bfbfa6c40c66a5bf11521c0c0f5))
+* fix call proxy error in member set and create pure ([#195](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/195)) ([51c2e8d](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/51c2e8d7956cee893d55d70532bdbe63187eaec0))
+* fix create flexible multisig error when creating multisig account ([#191](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/191)) ([141cd75](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/141cd7563587e6b3c68651623f6603f01e4e3102))
+* fix dapp page layout style ([#253](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/253)) ([96b2037](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/96b203740cac295ab79bf9860202d0441895ab8e))
+* fix icon color to use currentColor ([#186](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/186)) ([dce4a7f](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/dce4a7f1a69b298927713f8ee0684f3a4f85098c))
+* fix regionx dapp tag ([6032933](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/6032933b9d4a18ea4305d768fd639ecbdc19a380))
+* Fix some issues while connect wallet ([#220](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/220)) ([d8a0091](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/d8a0091e7703d5160f9159da22767408d215581d))
+* fix some ui issues ([65a0d21](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/65a0d21d88943034109246be268aeaabda1aa58e))
+* Fix some UI issues ([#257](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/257)) ([aab1d25](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/aab1d2598ed281850966282b10f0f1c234f36fd5))
+* Fix some ui issues ([#274](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/274)) ([7e8f474](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/7e8f474a6eb71ba1e4c279abdc0e7c88803f5779))
+* fix some ui issues ([#286](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/286)) ([4428749](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/442874918327f2f3c6cf2ad235abfb29fb53c7e3))
+* fix transfer display issue in batch call ([#184](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/184)) ([b61604f](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/b61604f1f0d3ea6447903b717a4488677ce93f4f))
+* Fix ui hierarchy issues ([#303](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/303)) ([e89fe92](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/e89fe92dc8257c877465eb3741ca286cb69b4735))
+* Fixed the issue of not being able to open dapp ([65af157](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/65af157789f58ecf19ecf473ed26a4fb34b9fdf0))
+* Fixed the problem of empty ui and skeleton appearing at the same time ([#289](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/289)) ([26271cc](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/26271ccc2e130b75cc6827404119dee0d599c16a))
+* improve user experience and fix bugs ([#222](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/222)) ([1977eec](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/1977eec3297619571f7f5870e5101423b928f209))
+* modal style and account menu style ([#170](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/170)) ([bf9357c](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/bf9357c2f219f2c095367f6d5080942c5a06e33a))
+* optimize balance fetching performance ([#228](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/228)) ([c7eb8f4](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/c7eb8f4b1a5223f8b9c3f5ea5e61611583d10f25))
+* optimize user experience and fix some bugs ([#226](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/226)) ([e625a39](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/e625a3994c39f92a41319e8fdcc585db5a55e219))
+* Remove duplicate dirty data in transaction approval ([#165](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/165)) ([9dea24a](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/9dea24a3e204f490fb33e418a175d1941a4b693d))
+* resolve transaction error caused by dryRun issue ([#211](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/211)) ([e28c562](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/e28c56289f43820927c715735983205902dadb58))
+* show cancel button for non-pure accounts ([#241](https://github.com/gx89qqhuy5vd/mimir-wallet/issues/241)) ([1af2031](https://github.com/gx89qqhuy5vd/mimir-wallet/commit/1af2031be1ee5852ebc084367116c1a4befc0b50))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @mimir-wallet/polkadot-core bumped to 3.0.0
+    * @mimir-wallet/service bumped to 3.0.0
+    * @mimir-wallet/ui bumped to 3.0.0
+
 ## [2.32.0](https://github.com/mimir-labs/mimir-wallet/compare/mimir-wallet-app-v2.31.0...mimir-wallet-app-v2.32.0) (2025-10-14)
 
 
